@@ -1,0 +1,178 @@
+{
+  "format_version": 2,
+  "revision": "2026-12-12",
+  "base_commit": "4f71f148551824a39581c019a2ca9fd557d64268",
+  "provenance": {
+    "historical_only": [
+      "data/artifact_manifest.json",
+      "data/verification_summary.json",
+      "REWRITE_2026-11-23.md"
+    ],
+    "retained": "Earlier verified_*.json spectral, block and observable runs.",
+    "endpoint": "New computation from model equations after review, not recovered original logs.",
+    "command": "python3 -W error code/endpoint_discrimination_20261212.py",
+    "output": "data/endpoint_verification_2026-12-12.json",
+    "figure_2": "Internal spacing relabeled using verified_perron and verified_precision.",
+    "pdf": "Rebuilt with pdflatex, bibtex and two further pdflatex passes."
+  },
+  "files": {
+    "code/endpoint_discrimination_20261212.py": {
+      "sha256": "95c672d7dd1cacf2c270670b7af197f40055a0f0f4d880468c95c60f0e31b353",
+      "bytes": 15938
+    },
+    "data/endpoint_verification_2026-12-12.json": {
+      "sha256": "ce9c0363ac81cda3adf229a2337ff3185e29fabb7e32af29f5592e78369aa77a",
+      "bytes": 278292
+    },
+    "data/artifact_manifest.json": {
+      "sha256": "b13a675150e1d94382612fc4210322dc5f6d81b8779ffdc4cdfe8232afc7ebd1",
+      "bytes": 4986
+    },
+    "REWRITE_2026-11-23.md": {
+      "sha256": "3869107140af7ed03e023aae9e0e60d774ad7b49208fcf62f38d53cf5f220392",
+      "bytes": 2842
+    },
+    "README.md": {
+      "sha256": "e775e3182770b41dbf806f1abfc0ac62ac752b10221874be39e168e846c23fb5",
+      "bytes": 11455
+    },
+    "PRECHECK_B.md": {
+      "sha256": "c30173e866a6d0a2449001093f997fad1c9ae76bf12fcc69adf5839e32603eba",
+      "bytes": 3479
+    },
+    "paper/manuscript.tex": {
+      "sha256": "25dcb37e222bd5e4aa8b151583c2c450ec96b49ecf476dc43d7f175214fc67c0",
+      "bytes": 23052
+    },
+    "paper/references.bib": {
+      "sha256": "12197e72ce1574bf39746f88b504f557459c405faa2150bfb4ea874a5ae9df23",
+      "bytes": 10225
+    },
+    "paper/manuscript.pdf": {
+      "sha256": "5b4bab9038bb898d53e213c77964e3d5856cdc565c75e3c421e4d08af0aaf662",
+      "bytes": 373897
+    },
+    "paper/supplement.tex": {
+      "sha256": "b10b21e19f8085c2396d9483488c8524098fe5099edd02a05ed8d71486a6f7eb",
+      "bytes": 59864
+    },
+    "paper/supplement.pdf": {
+      "sha256": "33720f75c26aa2a4e0f784bce09db33f8ca3d362a90d1babaa41546a38996b89",
+      "bytes": 468714
+    },
+    "code/spectral_analysis.py": {
+      "sha256": "4ac1fdd8947b23c67f2fdd8a7711cde725ed91eda5a8525ea5c12224bee1462e",
+      "bytes": 10876
+    },
+    "code/make_figures.py": {
+      "sha256": "10d275529709a0a81b5f10ec68ed2d49d4603ddcae3beef30f46b017292304cf",
+      "bytes": 6149
+    },
+    "code/package_source.py": {
+      "sha256": "376c412d10335b9415306b731f4ed2f49a03eac7494c454c3b4f4b8276bbf6ae",
+      "bytes": 3788
+    },
+    "code/observable_relaxation.py": {
+      "sha256": "419c438dce0d44decc2db9bd6ddcc11eaf39216e7848f0b5b21e4d790672ccbb",
+      "bytes": 17120
+    },
+    "code/make_observable_figures.py": {
+      "sha256": "cf2274e9175de129b1850c59f3651b5b6798498337162c0f90f593ab4a219b7f",
+      "bytes": 7298
+    },
+    "review/block_parity_review.py": {
+      "sha256": "8a695d0310f53db5347ccf422279d8d693145ed74e2cfeac5db759798edd417d",
+      "bytes": 19847
+    },
+    "review/prior_art.md": {
+      "sha256": "4037ed6847e8bed9093a619cf5e8fd8c717d77c2e8cb718ea0a53792fee8ab91",
+      "bytes": 11765
+    },
+    "review/semiclassical_review.md": {
+      "sha256": "6b069cba6a53bd39367fcec7789cd92da41b0ddff19cfa928a0f7cf99fa6a912",
+      "bytes": 3937
+    },
+    "review/observable_selection_review.md": {
+      "sha256": "960601bf014a3dbb08b28c79cfc837fbee9763dcf5080942dcd81f3232efc228",
+      "bytes": 5854
+    },
+    "data/verified_algebra.json": {
+      "sha256": "f20c0572c2ff268ba3be0bd7c4552ec15a918a1975d3913879d9a64ec16dae03",
+      "bytes": 3225
+    },
+    "data/verified_perron.json": {
+      "sha256": "0d908a30010a434d840d16e8b2dbc01a16fc4f94d1a2b87c7f2f39b9f4d2f9a2",
+      "bytes": 41828
+    },
+    "data/verified_precision.json": {
+      "sha256": "a0cbdeac39eb15cac5625b8a35e3dbf16d530edb08d81253a3ed750f640ed5eb",
+      "bytes": 4214
+    },
+    "data/verified_blocks.json": {
+      "sha256": "ca9ba9a7ce65af23f3173c565a885f4de6025828fb616f72787b53309448215d",
+      "bytes": 4467
+    },
+    "data/verification_summary.json": {
+      "sha256": "4722b386ab0b9dba022dbb70d8afcb9a04f3035f37f08789231628448517d8db",
+      "bytes": 3516
+    },
+    "data/scaling_table.csv": {
+      "sha256": "c17d45abc81c240ec52772d33433ab9fe8983c8c4e43edaa2bfaac402caaa839",
+      "bytes": 5237
+    },
+    "data/splitting_table.csv": {
+      "sha256": "20d116df1703d0d13ea523068ec719424a9bfc2d5ec737fe45e011cd018d4e67",
+      "bytes": 464
+    },
+    "data/verified_observables.json": {
+      "sha256": "d3464fcfd4cc9d21950a50168165547512ff665c507426ac01b225359ff618e7",
+      "bytes": 306233
+    },
+    "data/observable_dynamics_table.csv": {
+      "sha256": "06109a1b4c1309e86d7c40ade6d309c6550ea42b9470969e69c727c30fee3e84",
+      "bytes": 31739
+    },
+    "data/rate_hierarchy_table.csv": {
+      "sha256": "4612bbdf8d03faf077956b73915afcde320accc528a6b7187ab0b9b103fb4c2f",
+      "bytes": 1227
+    },
+    "figs/scaling.pdf": {
+      "sha256": "3be527bde36c3ecfa0452c406961092d7a2d510a363b0ad9459289db68269dd1",
+      "bytes": 44095
+    },
+    "figs/splitting.pdf": {
+      "sha256": "b12ae291143cc610a578e3e803fd9bb8d6c7c5ed3be66740adf49905b97cb537",
+      "bytes": 29418
+    },
+    "figs/scaling.png": {
+      "sha256": "afdce7790d120a43250b970e27a051e9baa1deae972876eb25910b492e4caf90",
+      "bytes": 149672
+    },
+    "figs/splitting.png": {
+      "sha256": "f8f4b9c8de684c980aa4179a0b8a0a7b18aca16764ad7d0e0c4069de1117b3ae",
+      "bytes": 42682
+    },
+    "figs/observable_dynamics.pdf": {
+      "sha256": "0c797015a361ec35ac5a3bf1833d6083557b314718c7a1c7410a611c1a9d14fa",
+      "bytes": 49182
+    },
+    "figs/observable_dynamics.png": {
+      "sha256": "be84ddc01061a5332acdc8d2936dd43050519f45191378f2d8fa16b2f05ce021",
+      "bytes": 157403
+    },
+    "figs/rate_hierarchy.pdf": {
+      "sha256": "33963d25a94d4d5b8021ecf38fb997e895e9cc046722523d2ad5d6a4e267ba5d",
+      "bytes": 38477
+    },
+    "figs/rate_hierarchy.png": {
+      "sha256": "033dc0c522ddd9fd87fc89d307422ed129b358071b7f2ddd1e5fb9221f8ab30c",
+      "bytes": 64139
+    }
+  },
+  "shared_style": {
+    "sha256": "87b778d9bea65aa4f31afa6a62e2b51a31e11521acb4931a6d1eb878ad9a1e6a",
+    "bytes": 3602,
+    "repository_source": "../../tools/figure_style.py",
+    "archive_path": "code/figure_style.py"
+  }
+}
